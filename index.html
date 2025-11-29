@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفعل المضارع في اللغة العربية</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .intro {
+            background: linear-gradient(135deg, #e0e7ff 0%, #ede9fe 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border-right: 5px solid #5a67d8;
+        }
+
+        .intro h2 {
+            color: #5a67d8;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #4a5568;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h3 {
+            color: #6b46c1;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #e0e7ff;
+        }
+
+        .section p {
+            font-size: 1.15em;
+            line-height: 1.9;
+            color: #4a5568;
+            margin-bottom: 15px;
+        }
+
+        .example-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            padding: 20px 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border-right: 5px solid #f59e0b;
+        }
+
+        .example-box p {
+            font-size: 1.2em;
+            color: #92400e;
+            font-weight: 600;
+            margin: 8px 0;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border-right: 5px solid #f59e0b;
+        }
+
+        .highlight h4 {
+            color: #d97706;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .highlight ul {
+            margin-right: 30px;
+        }
+
+        .highlight li {
+            font-size: 1.15em;
+            line-height: 2;
+            color: #4a5568;
+            margin-bottom: 10px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, #e0e7ff 0%, #ede9fe 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border-right: 5px solid #6b46c1;
+        }
+
+        .info-card h4 {
+            color: #5a67d8;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+
+        .info-card p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #4a5568;
+        }
+
+        .tools-box {
+            background: linear-gradient(135deg, #e0e7ff 0%, #ede9fe 100%);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border-right: 5px solid #5a67d8;
+        }
+
+        .tools-box h4 {
+            color: #5a67d8;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+
+        .tools-box p {
+            font-size: 1.15em;
+            line-height: 1.9;
+            color: #4a5568;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 1.1em;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>الفعل المضارع</h1>
+            <p class="subtitle">إعراب الفعل المضارع في اللغة العربية</p>
+        </header>
+
+        <div class="content">
+            <div class="intro">
+                <h2>أقسام الفعل المضارع</h2>
+                <p>الفعل المضارع ينقسم إلى:</p>
+                <p>1- صحيح الآخر</p>
+                <p>2- معتل الآخر</p>
+                <p>3- الأفعال الخمسة</p>
+            </div>
+
+            <div class="highlight">
+                <h4>قاعدة مهمة</h4>
+                <ul>
+                    <li>الفعل المضارع دائمًا مرفوع؛ ما لم تسبقه أداة نصب أو جزم</li>
+                </ul>
+            </div>
+
+            <div class="tools-box">
+                <h4>أدوات النصب</h4>
+                <p>أن - لن - كي - إذن - لام التعليل</p>
+            </div>
+
+            <div class="tools-box">
+                <h4>أدوات الجزم</h4>
+                <p>لا الناهية - لام الأمر - لم - لما</p>
+            </div>
+
+            <div class="section">
+                <h3>الفعل المضارع صحيح الآخر</h3>
+                
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>يرفع بالضمة</h4>
+                    <div class="example-box">
+                        <p>مثل: يكرمُ العربي ضيفه</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>ينصب بالفتحة</h4>
+                    <div class="example-box">
+                        <p>مثل: علي أن أعزَ جاري</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>يجزم بالسكون</h4>
+                    <div class="example-box">
+                        <p>مثل: لنتعلمْ ما ينفعنا (اللام أداة الجزم)</p>
+                    </div>
+                    <p>وفي بعض الأحيان يعرب بالكسرة لعدم التقاء ساكنين</p>
+                    <div class="example-box">
+                        <p>مثل: لم يكرمِ البخيل ضيفه</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>الفعل المضارع معتل الآخر</h3>
+                
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>يرفع بالضمة المقدرة للتعذر</h4>
+                    <p>(عندما يكون معتلاً بالألف)</p>
+                    <div class="example-box">
+                        <p>مثل: أسعى للنجاح</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>يرفع بالضمة المقدرة للثقل</h4>
+                    <p>(عندما يكون معتلاً بالواو والياء)</p>
+                    <div class="example-box">
+                        <p>مثل: يرمي الحاج الجمرات - ندعو الله وحده</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>ينصب بالفتحة الظاهرة</h4>
+                    <div class="example-box">
+                        <p>مثل: يسرني أن تجنيَ ثمرة جهدك</p>
+                    </div>
+                    <h4 style="margin-top: 20px;">ينصب بالفتحة المقدرة</h4>
+                    <p>على الألف للتعذر</p>
+                    <div class="example-box">
+                        <p>مثل: لن أسعى بالشر</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>يجزم بحذف حرف العلة</h4>
+                    <p>ويعوض عنه بحركته المناسبة</p>
+                    <div class="example-box">
+                        <p>مثل: لا تسعَ بالشر</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>الأفعال الخمسة</h3>
+                
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>ترفع بثبوت النون</h4>
+                    <div class="example-box">
+                        <p>مثل: الأطفال يحفظون القرآن</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>تنصب بحذف النون</h4>
+                    <div class="example-box">
+                        <p>مثل: جاء الأطفال كي يحفظوا القرآن</p>
+                    </div>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>تجزم بحذف النون</h4>
+                    <div class="example-box">
+                        <p>مثل: لم يحفظوا القرآن</p>
+                    </div>
+                </div>
+
+                <div class="highlight">
+                    <h4>الأفعال الخمسة: كل فعل اتصل به</h4>
+                    <ul>
+                        <li>1- ألف الاثنين: يكتبان - تكتبان</li>
+                        <li>2- واو الجماعة: يكتبون - تكتبون</li>
+                        <li>3- ياء المخاطبة: تكتبين</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>أسلوب الشرط</h3>
+                
+                <div class="tools-box">
+                    <h4>أدوات الشرط</h4>
+                    <p>إن - مَن - ما - مهما - حيثما - كيفما - أنَّى - متى - أيان - أين</p>
+                </div>
+
+                <div class="info-card" style="margin: 20px 0;">
+                    <h4>يتكون أسلوب الشرط من</h4>
+                    <p>1- أداة الشرط</p>
+                    <p>2- فعل الشرط</p>
+                    <p>3- جواب الشرط</p>
+                </div>
+
+                <div class="highlight">
+                    <h4>ملاحظة مهمة</h4>
+                    <ul>
+                        <li>فعل الشرط وجوابه دائمًا مجزومان</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>الفعل المضارع في اللغة العربية</p>
+        </footer>
+    </div>
+</body>
+</html>
